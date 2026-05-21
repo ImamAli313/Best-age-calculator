@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <h2>Age Calculator</h2>
+        <p class="subtitle">Enter your date of birth to calculate your exact age.</p>
+        
+        <div class="input-group">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" required>
+        </div>
+        
+        <button id="calculate-btn">Calculate Age</button>
+        
+        <div class="result-container" id="result-container">
+            <div class="result-box">
+                <span id="years" class="result-number">--</span>
+                <span class="result-label">Years</span>
+            </div>
+            <div class="result-box">
+                <span id="months" class="result-number">--</span>
+                <span class="result-label">Months</span>
+            </div>
+            <div class="result-box">
+                <span id="days" class="result-number">--</span>
+                <span class="result-label">Days</span>
+            </div>
+        </div>
+        <p id="error-msg" class="error-text"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
